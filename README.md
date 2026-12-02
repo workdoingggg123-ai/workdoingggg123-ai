@@ -1,235 +1,111 @@
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080A0D,45:102C27,100:16B887&height=220&section=header&text=MEET%20PATEL&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20WHAT'S%20NEXT&descSize=17&descAlignY=60&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=9AF2CB&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Exploring+Artificial+Intelligence;Frontend+Developer+%7C+Problem+Solver;Future+Full-Stack+Developer+%26+AI+Engineer;Building+Ideas+Into+Real+Products" />
-
-<br/>
-
-<a href="https://github.com/workdoingggg123-ai">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=9AF2CB"/>
-</a>
-<a href="https://www.linkedin.com/in/meet-patel-29ba0a373/">
-<img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://tasknexux.vercel.app/">
-<img src="https://img.shields.io/badge/TASK_NEXUS-0D1117?style=for-the-badge&logo=vercel&logoColor=9AF2CB"/>
-</a>
-
-<br/><br/>
-
-**LEARN DEEPLY. BUILD FEARLESSLY. CREATE IMPACT.**
-
-</div>
-
----
-
-## ◈ ABOUT ME
-
-Hey! I'm **Meet Patel**, a third-semester Computer Science Engineering student at **Shree Swaminarayan Institute of Technology (SSIT), Gandhinagar**, affiliated with Gujarat Technological University.
-
-I'm passionate about exploring the intersection of **Artificial Intelligence, Software Engineering and Innovation**.
-
-I don't just want to understand technology — I want to experiment with it, build useful products and discover what's possible.
-
-- 🤖 Exploring Artificial Intelligence, AI tools and emerging technologies.
-- 💻 Building frontend applications using JavaScript and React.
-- ⚛️ Learning React, Hooks, Context API and Redux Toolkit.
-- 🧠 Practicing Data Structures and Algorithms using C.
-- 🐍 Exploring Python and strengthening programming fundamentals.
-- 🗄️ Learning DBMS, SQL and database concepts.
-- 🎤 Interested in public speaking, communication and leadership.
-- 🏃 Sports enthusiast with a focus on discipline and teamwork.
-
-**My long-term vision:** Become a Full-Stack Developer and AI Engineer who builds meaningful technology.
-
----
-
-## ◈ WHAT I'M BUILDING TOWARDS
-
-<div align="center">
-
-| AREA | CURRENT FOCUS |
-|:---|:---|
-| Artificial Intelligence | AI tools, models and experimentation |
-| Frontend Engineering | React, JavaScript, Redux Toolkit |
-| Programming | C, Python, JavaScript |
-| Problem Solving | DSA, algorithms and complexity |
-| Computer Science | DBMS, SQL and fundamentals |
-| Future Direction | Full-Stack Development + AI |
-
-</div>
-
----
-
-## ◈ TECH STACK
-
-### Languages & Fundamentals
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,python,html,css,js" />
+<h1 align="center">Hi 👋, I'm Jiya Jahnavi</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=480&color=6EC9FF&lines=Machine+Learning+Enthusiast;Web+Developer;Exploring+Data+Science" alt="Typing SVG" />
+  
+</p>
+<p align="left"> 
+  <img src="https://komarev.com/ghpvc/?username=jiyajahnavi&style=for-the-badge&label=Profile%20Views&color=8A2BE2&logo=github" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/jiyajahnavi?style=for-the-badge&logo=github&label=Followers&color=0d8abc" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/jiyajahnavi?style=for-the-badge&logo=github&label=Stars&color=FFA500" alt="GitHub Stars" />
+  <a href="https://wakatime.com/@jiyajahnavi">
+    <img src="https://wakatime.com/badge/user/018b7c34-66c0-414f-bed4-3cc0802eb59d.svg?style=for-the-badge" alt="WakaTime" />
+  </a>
+  
 </p>
 
-### Frontend Development
+🔭 I’m currently working on [![Satellite Image Classification](https://img.shields.io/badge/Satellite-Image--Classification-orange?style=flat&logo=github&logoColor=white&color=orange&labelColor=orange)](https://github.com/jiyajahnavi/Satelite-Image-Classification)
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,redux,vite" />
-</p>
 
-### Development Tools
+![](https://img.shields.io/badge/🌱%20I’m%20currently%20learning-%234ea94b?style=for-the-badge&logoColor=white)![](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=python&logoColor=white)
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
 
-### Currently Exploring
+  
+👨‍💻 All of my projects are available at 
+  <a href="https://jiya-jahnavi-portfolio.netlify.app/">
+    <img 
+      src="https://img.shields.io/badge/Portfolio-Visit-orange?style=flat&logo=firefox&logoColor=white&color=ff7e5f&labelColor=ffa500" 
+      style="position: relative; top: 4px;" 
+      alt="Portfolio" />
+      
+  </a>
 
-<p>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-111827?style=for-the-badge&logo=openai&logoColor=9AF2CB"/>
-<img src="https://img.shields.io/badge/Machine_Learning-111827?style=for-the-badge&logo=tensorflow&logoColor=orange"/>
-<img src="https://img.shields.io/badge/Backend_Development-111827?style=for-the-badge&logo=nodedotjs&logoColor=green"/>
-</p>
+ 🌐 Let's connect on 
+  <a href="https://www.linkedin.com/in/jiya-jahnavi">
+    <img 
+      src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&color=0a66c2&labelColor=004182" 
+      style="position: relative; top: 4px;" 
+      alt="LinkedIn" />
+  </a>
+  
 
----
+⚡ Fun fact   **My first line of code was not 'Hello World' ✨**
 
-## ◈ FEATURED PROJECTS
 
-### 01. GitHub Profile Finder
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake.svg" />
+</picture>
 
-A React application that allows users to search GitHub profiles and explore public user information.
 
-**Highlights**
-- GitHub REST API integration
-- User search functionality
-- Profile information display
-- Dynamic React components
 
-**Tech:** React · JavaScript · GitHub API
-
-<a href="https://github.com/workdoingggg123-ai/React-GitProfile-FInder">
-SOURCE CODE ↗
+<a href="https://leetcode.com/u/jiyajahnavi/" target="_blank">
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
+    alt="LeetCode"
+    width="40"
+    height="40"
+    style="position: relative; top: 4px;" />
 </a>
 
----
-
-### 02. Task Nexus — Task Manager
-
-A browser-based productivity application designed to organize tasks and manage daily activities.
-
-**Highlights**
-- Create and manage tasks
-- Priority-based organization
-- Completed and pending tasks
-- LocalStorage persistence
-- Dark mode interface
-
-**Tech:** HTML · CSS · JavaScript · LocalStorage
-
-<a href="https://tasknexux.vercel.app/">LIVE DEMO ↗</a> | 
-<a href="https://github.com/workdoingggg123-ai/task_manager-2.0">SOURCE CODE ↗</a>
-
----
-
-### 03. Netflix UI Clone
-
-A frontend recreation inspired by the Netflix streaming interface.
-
-**Tech:** HTML · CSS
-
-<a href="https://meetntflix.netlify.app/">LIVE DEMO ↗</a>
-
----
-
-## ◈ LEADERSHIP & COMMUNITY
-
-**Google Developer Group — College Co-Lead**
-
-Contributing to a developer community focused on technical learning, collaboration and knowledge sharing.
-
-**SSIT Skill Development Club — Web Development Lead**
-
-Supporting web development activities and helping students develop practical technical skills.
-
-**Hackathon Experience**
-
-Participated in three hackathons, including inter-college competitions and an event at Nirma University.
-
-I believe technology grows stronger when people learn, experiment and build together.
-
----
-
-## ◈ ACADEMIC JOURNEY
-
-<div align="center">
-
-| ACADEMIC PERFORMANCE | RESULT |
-|:---|:---:|
-| Semester 1 SPI | 9.50 |
-| Semester 2 SPI | 9.65 |
-| **Overall CPI** | **9.58** |
-
-</div>
-
----
-
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=workdoingggg123-ai&show_icons=true&theme=transparent&hide_border=true&title_color=9AF2CB&icon_color=16B887&text_color=C7D1CB&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=workdoingggg123-ai&layout=compact&theme=transparent&hide_border=true&title_color=9AF2CB&text_color=C7D1CB" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=workdoingggg123-ai&theme=transparent&hide_border=true&ring=16B887&fire=9AF2CB&currStreakLabel=9AF2CB" />
-
-<br/>
-
-<img width="95%" src="https://ghchart.rshah.org/16B887/workdoingggg123-ai" />
-
-</div>
-
----
-
-## ◈ WHAT'S NEXT?
-
-- [ ] Strengthen Data Structures and Algorithms.
-- [ ] Build advanced React applications.
-- [ ] Master Redux Toolkit and modern frontend patterns.
-- [ ] Learn backend development and database integration.
-- [ ] Build practical AI-powered applications.
-- [ ] Explore Machine Learning.
-- [ ] Contribute to open-source projects.
-- [ ] Build and deploy full-stack products.
-
----
-
-## ◈ LET'S CONNECT
-
-<div align="center">
-
-### GOOD IDEAS BECOME GREAT PRODUCTS WHEN PEOPLE BUILD TOGETHER.
-
-Interested in AI, software development, hackathons, collaboration or exchanging ideas?
-
-Let's connect.
-
-<br/>
-
-<a href="https://github.com/workdoingggg123-ai">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-111827?style=for-the-badge&logo=github&logoColor=9AF2CB"/>
+<a href="https://www.hackerrank.com/jiyajahnavi" target="_blank">
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/6/65/HackerRank_logo.png"
+    alt="HackerRank"
+    width="40"
+    height="40"
+    style="position: relative; top: 4px;" />
 </a>
+<h3 align="left">Languages and Tools:</h3>
 
-<a href="https://www.linkedin.com/in/meet-patel-29ba0a373/">
-<img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="40"/>
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40"/>
+</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="GitHub contributions" src="assets/stats-dark.svg" />
+</picture>
 
-<br/><br/>
 
-**BUILDING TODAY. LEARNING EVERY DAY. CREATING TOMORROW.**
+<table>
+<tr>
+<td>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16B887,55:102C27,100:080A0D&height=120&section=footer"/>
+![](https://streak-stats.demolab.com?user=jiyajahnavi&theme=tokyonight)
 
-</div>
+</td>
+<td>
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=jiyajahnavi&layout=compact&theme=tokyonight)
+
+</td>
+</tr>
+</table>
