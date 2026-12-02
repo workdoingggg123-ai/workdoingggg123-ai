@@ -1,111 +1,99 @@
-<h1 align="center">Hi 👋, I'm Jiya Jahnavi</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=480&color=6EC9FF&lines=Machine+Learning+Enthusiast;Web+Developer;Exploring+Data+Science" alt="Typing SVG" />
-  
-</p>
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=jiyajahnavi&style=for-the-badge&label=Profile%20Views&color=8A2BE2&logo=github" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/jiyajahnavi?style=for-the-badge&logo=github&label=Followers&color=0d8abc" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/jiyajahnavi?style=for-the-badge&logo=github&label=Stars&color=FFA500" alt="GitHub Stars" />
-  <a href="https://wakatime.com/@jiyajahnavi">
-    <img src="https://wakatime.com/badge/user/018b7c34-66c0-414f-bed4-3cc0802eb59d.svg?style=for-the-badge" alt="WakaTime" />
-  </a>
-  
-</p>
+&#x20;\<h1 align="center">Hey 👋, I'm Meet Patel\</h1>
 
-🔭 I’m currently working on [![Satellite Image Classification](https://img.shields.io/badge/Satellite-Image--Classification-orange?style=flat&logo=github&logoColor=white&color=orange&labelColor=orange)](https://github.com/jiyajahnavi/Satelite-Image-Classification)
+\<h3 align="center">Computer Science Student | Full-Stack Developer | AI Enthusiast\</h3>
 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C896&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Frontend+Development+%7C+React+%26+JavaScript;Exploring+Artificial+Intelligence;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00C896\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Frontend+Development+%7C+React+%26+JavaScript;Exploring+Artificial+Intelligence;Learning+Something+New+Every+Day)" alt="Typing SVG"/>
+\</p>
 
-![](https://img.shields.io/badge/🌱%20I’m%20currently%20learning-%234ea94b?style=for-the-badge&logoColor=white)![](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=python&logoColor=white)
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=workdoingggg123-ai&style=for-the-badge&color=00C896&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=workdoingggg123-ai\&style=for-the-badge\&color=00C896\&label=PROFILE+VIEWS)" alt="Profile Views"/>
+&#x20; \<img src="[https://img.shields.io/github/followers/workdoingggg123-ai?style=for-the-badge&color=blue&logo=github&label=FOLLOWERS](https://img.shields.io/github/followers/workdoingggg123-ai?style=for-the-badge\&color=blue\&logo=github\&label=FOLLOWERS)" alt="Followers"/>
+&#x20; \<img src="[https://img.shields.io/github/stars/workdoingggg123-ai?style=for-the-badge&color=orange&logo=github&label=STARS](https://img.shields.io/github/stars/workdoingggg123-ai?style=for-the-badge\&color=orange\&logo=github\&label=STARS)" alt="Stars"/>
+\</p>
 
+---
 
-  
-👨‍💻 All of my projects are available at 
-  <a href="https://jiya-jahnavi-portfolio.netlify.app/">
-    <img 
-      src="https://img.shields.io/badge/Portfolio-Visit-orange?style=flat&logo=firefox&logoColor=white&color=ff7e5f&labelColor=ffa500" 
-      style="position: relative; top: 4px;" 
-      alt="Portfolio" />
-      
-  </a>
+### 🚀 About Me
 
- 🌐 Let's connect on 
-  <a href="https://www.linkedin.com/in/jiya-jahnavi">
-    <img 
-      src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&logoColor=white&color=0a66c2&labelColor=004182" 
-      style="position: relative; top: 4px;" 
-      alt="LinkedIn" />
-  </a>
-  
+- 🎓 Computer Science Engineering student at **SSIT, Gandhinagar**
+- 💻 Interested in **Full-Stack Development and Artificial Intelligence**
+- ⚛️ Working with **React, JavaScript and modern frontend technologies**
+- 🧠 Practicing Data Structures and Algorithms using **C**
+- 🐍 Exploring Python and AI technologies
+- 🌱 Always learning, experimenting and building projects
+- 🤝 Active in college developer communities and technical activities
 
-⚡ Fun fact   **My first line of code was not 'Hello World' ✨**
+### 🔭 What I'm Working On
 
+\<p>   \<a href="[https://github.com/workdoingggg123-ai/React-GitProfile-FInder](https://github.com/workdoingggg123-ai/React-GitProfile-FInder)">     \<img src="[https://img.shields.io/badge/GitHub_Profile_Finder-Explore_Project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub_Profile_Finder-Explore_Project-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile Finder"/>   \</a>   \<a href="[https://github.com/workdoingggg123-ai/task_manager-2.0](https://github.com/workdoingggg123-ai/task_manager-2.0)">     \<img src="[https://img.shields.io/badge/Task_Nexus-Task_Manager-00C896?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Task_Nexus-Task_Manager-00C896?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Task Nexus"/>   \</a> \</p>
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/mglsj/mglsj/snake/github-snake.svg" />
-</picture>
+### 🌱 Currently Learning
 
+\<p>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Artificial_Intelligence-102230?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-102230?style=for-the-badge\&logo=openai\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Data_Structures-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/Data_Structures-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/> \</p>
 
+### 👨‍💻 Featured Projects
 
-<a href="https://leetcode.com/u/jiyajahnavi/" target="_blank">
-  <img 
-    src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
-    alt="LeetCode"
-    width="40"
-    height="40"
-    style="position: relative; top: 4px;" />
-</a>
+\<table>   \<tr>     \<td width="50%">       \<h3 align="center">GitHub Profile Finder\</h3>       \<p align="center">         \<a href="[https://github.com/workdoingggg123-ai/React-GitProfile-FInder](https://github.com/workdoingggg123-ai/React-GitProfile-FInder)">           \<img src="[https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge\&logo=github)"/>         \</a>       \</p>       \<p>A React application that uses the GitHub REST API to search and display GitHub profile information.\</p>       \<p>\<strong>Tech:\</strong> React · JavaScript · GitHub API\</p>     \</td>     \<td width="50%">       \<h3 align="center">Task Nexus\</h3>       \<p align="center">         \<a href="[https://tasknexux.vercel.app/](https://tasknexux.vercel.app/)">           \<img src="[https://img.shields.io/badge/LIVE_DEMO-00C896?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-00C896?style=for-the-badge\&logo=vercel\&logoColor=white)"/>         \</a>         \<a href="[https://github.com/workdoingggg123-ai/task_manager-2.0](https://github.com/workdoingggg123-ai/task_manager-2.0)">           \<img src="[https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge\&logo=github)"/>         \</a>       \</p>       \<p>A task management application with local storage, priority management, task completion and dark mode.\</p>       \<p>\<strong>Tech:\</strong> HTML · CSS · JavaScript\</p>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<h3 align="center">Netflix UI Clone\</h3>       \<p align="center">         \<a href="[https://meetntflix.netlify.app/](https://meetntflix.netlify.app/)">           \<img src="[https://img.shields.io/badge/LIVE_DEMO-E50914?style=for-the-badge&logo=netflix&logoColor=white](https://img.shields.io/badge/LIVE_DEMO-E50914?style=for-the-badge\&logo=netflix\&logoColor=white)"/>         \</a>       \</p>       \<p>A Netflix-inspired frontend interface built to practice responsive UI development.\</p>       \<p>\<strong>Tech:\</strong> HTML · CSS · JavaScript\</p>     \</td>     \<td width="50%">       \<h3 align="center">More Coming Soon\</h3>       \<p align="center">         \<img src="[https://img.shields.io/badge/IN_PROGRESS-6C63FF?style=for-the-badge](https://img.shields.io/badge/IN_PROGRESS-6C63FF?style=for-the-badge)"/>       \</p>       \<p>Continuously experimenting with new technologies and building projects to improve my development skills.\</p>     \</td>   \</tr> \</table>
 
-<a href="https://www.hackerrank.com/jiyajahnavi" target="_blank">
-  <img 
-    src="https://upload.wikimedia.org/wikipedia/commons/6/65/HackerRank_logo.png"
-    alt="HackerRank"
-    width="40"
-    height="40"
-    style="position: relative; top: 4px;" />
-</a>
-<h3 align="left">Languages and Tools:</h3>
+### 🏆 Achievements & Leadership
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="40"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40"/>
-</p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub contributions" src="assets/stats-dark.svg" />
-</picture>
+- ⭐ Semester 1 SPI: **9.50**
+- ⭐ Semester 2 SPI: **9.65**
+- 🎓 Overall CPI: **9.58**
+- 🚀 Participated in **3 hackathons**, including an inter-college event and a Nirma University event.
+- 🌐 **GDG College Co-Lead**
+- 💡 **SSIT Skill Development Club – Web Development Lead**
 
+### 🛠️ Languages and Tools
 
-<table>
-<tr>
-<td>
+\<h4>Programming Languages\</h4>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,python,js](https://skillicons.dev/icons?i=c,python,js)"/>
+\</p>
 
-![](https://streak-stats.demolab.com?user=jiyajahnavi&theme=tokyonight)
+\<h4>Frontend Development\</h4>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,redux](https://skillicons.dev/icons?i=html,css,react,redux)"/>
+\</p>
 
-</td>
-<td>
+\<h4>Tools and Platforms\</h4>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,vercel](https://skillicons.dev/icons?i=git,github,vscode,mysql,vercel)"/>
+\</p>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jiyajahnavi&layout=compact&theme=tokyonight)
+### 📊 GitHub Statistics
 
-</td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=workdoingggg123-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=workdoingggg123-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.demolab.com?user=workdoingggg123-ai&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=workdoingggg123-ai\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=workdoingggg123-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=workdoingggg123-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+\</p>
+
+### 🐍 Contribution Graph
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+\</p>
+
+### 🌐 Let's Connect
+
+\<p align="left">
+&#x20; \<a href="[https://github.com/workdoingggg123-ai](https://github.com/workdoingggg123-ai)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/meet-patel-29ba0a373/](https://www.linkedin.com/in/meet-patel-29ba0a373/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great things are built one line of code at a time."\</i>
+\</p>
+
+\<h3 align="center">Thanks for visiting! ✨\</h3>
